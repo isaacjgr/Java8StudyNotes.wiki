@@ -21,7 +21,7 @@ Granada: Hotal La mar dulce,
 
 - Access to the super class members just if it can see members
 
-- Access modifiers that allow to see base class members: _Default _just if they are in the same package, _Protected _and _Public_
+- Access modifiers that allow to see base class members: _Default_ just if they are in the same package, _Protected_ and _Public_
 
 # Polymorphism
 
