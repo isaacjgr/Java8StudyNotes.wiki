@@ -3,13 +3,17 @@ http://www.dw.com/en/workplace-40-who-will-be-left-behind/av-37745856
 workplace 4.0
 
 
-Inheritance
+# Inheritance
 
-Polymorphism
+## Benefits
 
-Casting
+-size, add and delete properties or behaviors easily.
 
-Super and this
+# Polymorphism
 
-Lambda
+# Casting
+
+# Super and this
+
+# Lambda
 
