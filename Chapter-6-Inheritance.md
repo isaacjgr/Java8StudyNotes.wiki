@@ -25,6 +25,8 @@ Granada: Hotal La mar dulce,
 
 - Can't inherit the constructor of base class, but it can call it
 
+pg. 392
+
 # Polymorphism
 
 # Casting
