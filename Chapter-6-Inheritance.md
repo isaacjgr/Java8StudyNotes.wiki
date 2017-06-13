@@ -23,6 +23,8 @@ Granada: Hotal La mar dulce,
 
 - Access modifiers that allow to see base class members: _Default_ just if they are in the same package, _Protected_ and _Public_
 
+- Can't inherit the constructor of base class, but it can call it
+
 # Polymorphism
 
 # Casting
