@@ -23,7 +23,9 @@ Granada: Hotal La mar dulce,
 
 - Access modifiers that allow to see base class members: _Default_ just if they are in the same package, _Protected_ and _Public_
 
-- Can't inherit the constructor of base class, but it can call it
+- Can't inherit the constructor of base class, but it can call it using _super_ 
+
+- Using the same names of methods and variables as the parent class, it _overrides_ them
 
 pg. 392
 
