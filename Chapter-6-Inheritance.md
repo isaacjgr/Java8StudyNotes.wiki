@@ -25,7 +25,9 @@ Granada: Hotal La mar dulce,
 
 - Can't inherit the constructor of base class, but it can call it using _super_ 
 
-- Using the same names of methods and variables as the parent class, it _overrides_ them
+- _Overrides_ the parent class members using the same names of methods and variables of its parent
+
+- Abstract class allows to categorize or groups, implementing on its subclasses
 
 pg. 392
 
