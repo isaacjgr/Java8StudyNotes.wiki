@@ -27,7 +27,9 @@ Granada: Hotal La mar dulce,
 
 - _Overrides_ the parent class members using the same names of methods and variables of its parent
 
-- Abstract class allows to categorize or groups, implementing on its subclasses
+- Abstract base class allows to categorize or groups, implementing code on its subclasses
+
+
 
 pg. 392
 
