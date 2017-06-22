@@ -1,9 +1,10 @@
-http://www.dw.com/en/workplace-40-who-will-be-left-behind/av-37745856
-
 workplace 4.0
 
 Granada: Hotal La mar dulce, 
 
+MOACYR Z MOTORS - Ford Focus 2012 automatico
+
+Teléfono 	6040-3050 / 8868-6869 / 6421-1381
 
 # Inheritance
 
@@ -17,7 +18,7 @@ Granada: Hotal La mar dulce,
 
 4. Reuse code
 
----
+## Rules
 
 - Access to the super class members just if it can see members
 
@@ -27,7 +28,15 @@ Granada: Hotal La mar dulce,
 
 - _Overrides_ the parent class members using the same names of methods and variables of its parent
 
-- Abstract base class allows to categorize or groups, implementing code on its subclasses
+- Abstract base class allows to categorize or groups, force to implementing abstract methods on its derived classes
+
+---
+
+- You can not create objects of an abstract class
+
+- If a class has abstract methods, class must be declared as abstract.
+
+- Abstract methods should be implemented in derived classes, if not, derived class should be declared as abstract
 
 
 
