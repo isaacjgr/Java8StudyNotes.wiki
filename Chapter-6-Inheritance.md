@@ -38,9 +38,11 @@ Teléfono 	6040-3050 / 8868-6869 / 6421-1381
 
 - Abstract methods should be implemented in derived classes, if not, derived class should be declared as abstract
 
+## Interfaces
 
+Java 8 allows to implement methods and define static methods. Also you can inheriting multiple interfaces not in case of classes
 
-pg. 392
+Implicit and explicit properties of interface members
 
 # Polymorphism
 
