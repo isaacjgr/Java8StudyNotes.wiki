@@ -40,9 +40,15 @@ Teléfono 	6040-3050 / 8868-6869 / 6421-1381
 
 ## Interfaces
 
+Interface is a contract of _how_ objects behavior will be.
+
 Java 8 allows to implement methods and define static methods. Also you can inheriting multiple interfaces not in case of classes
 
-Implicit and explicit properties of interface members
+Interface variables are implicit public, static and final; also the methods are implicit public and abstract.
+
+An interface can never extend any class.
+
+
 
 # Polymorphism
 
