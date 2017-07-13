@@ -40,15 +40,23 @@ Teléfono 	6040-3050 / 8868-6869 / 6421-1381
 
 ## Interfaces
 
-Interface is a contract of _how_ objects behavior will be.
+- Interface is a contract of _how_ objects behavior will be.
 
-Java 8 allows to implement methods and define static methods. Also you can inheriting multiple interfaces not in case of classes
+- Java 8 allows to implement methods and define static methods. Also you can inheriting multiple interfaces not in case of classes
 
-Interface variables are implicit public, static and final; also the methods are implicit public and abstract.
+- Interface Methods always are public
 
-An interface can never extend any class.
+- Interface Variables always are public, static and final
 
+- An interface can never extend any class.
 
+* abstract methods: Interfaces have implicit Abstract methods. If you want to implement methods, you should use static or default
+
+* Default methods (new in Java 8): This is to add behavior just inside interfaces. Implementing classes could override or not. In earlier Java versions implementation should be applied in classes and super classes
+
+* static methods (new in Java 8): Allows to implement methods in Interfaces that doesn't change
+
+(404)
 
 # Polymorphism
 
@@ -58,3 +66,6 @@ An interface can never extend any class.
 
 # Lambda
 
+# Important Tips
+
+- The _strictfp_ keyword guarantees that results of all floating-point calculations are identical on all platforms
