@@ -54,7 +54,15 @@ Teléfono 	6040-3050 / 8868-6869 / 6421-1381
 
 * Default methods (new in Java 8): This is to add behavior just inside interfaces. Implementing classes could override or not. In earlier Java versions implementation should be applied in classes and super classes
 
-* static methods (new in Java 8): Allows to implement methods in Interfaces that doesn't change
+* static methods (new in Java 8): Allows to implement methods in Interfaces that doesn't change. It should be called preceding the interface name.
+
+### Implementing a single interface
+
++ Should implement all abstract methods
+
++ Should override the default methods from interface, else, the behavior will be from the interface
+
++ Static methods from interface will not be override or overload if a class that implements the interface create a method with the same sign.
 
 (404)
 
