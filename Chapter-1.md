@@ -13,3 +13,29 @@
  
 
     interface InterfaceName
+
+# Non-access modifiers
+
+## Abstract
+
+- An abstract class can't be instantiated
+
+- A concrete class can't define abstract methods
+
+- Interfaces are abstract by default
+
+
+
+- Abstract methods doesn't have a body, they are implemented by derived classes
+
+    public abstract  void perform();
+
+- None of different variables could be abstract
+
+## Final
+
+Final could be used in classes, variables or methods
+
+- A final class can't be extended by another class
+
+- A final variable can't be reasigned value
