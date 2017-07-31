@@ -38,4 +38,6 @@ Final could be used in classes, variables or methods
 
 - A final class can't be extended by another class
 
-- A final variable can't be reasigned value
+- A final variable can't be reasigned a value. But calling methods that change the state could be possible.
+
+- A final mehod can't be override by extended class
