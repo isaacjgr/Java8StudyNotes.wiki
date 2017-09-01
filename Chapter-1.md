@@ -1,3 +1,9 @@
+# Executable Java Applications
+
+    public static void main(String args[]){
+
+    }
+
 # Structure of a Java Class
 
     package PackageName;
