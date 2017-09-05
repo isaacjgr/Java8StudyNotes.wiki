@@ -32,7 +32,11 @@
 
 - Package statement should be the first line in code, except comments
 
+Example: com.oracle.javacert.associate.ExamQuestion
 
+- Import statement should have a fully qualified name of a class. Example: java.sql.Date
+
+- Import could include all classes and interfaces inside 
 
 # Non-access modifiers
 
