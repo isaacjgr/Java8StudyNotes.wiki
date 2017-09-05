@@ -33,15 +33,25 @@ Segunda serie de burpies
 Estiramientos
 
 orden salario
+	
+Sobrante	680
 
-		Quinc	
-Sobrante	680	340	201
-Men	2000	1000	861
-33%	660	330	
-Ahorro	600	300	
-Alquiler	300	150	
-Telef	20	10	
-Casa	120	60	
-Comida	120	60	
-Gas	160	80	
+Men	2000
+
+33%	660
+
+Ahorro	600
+
+Alquiler	300
+
+Telef	20
+
+Casa	120
+
+Comida	120
+
+Gas	160
+
+Restante 201
+
 
