@@ -1,9 +1,3 @@
-# Executable Java Applications
-
-    public static void main(String args[]){
-
-    }
-
 # Structure of a Java Class
 
     package PackageName;
@@ -19,6 +13,26 @@
  
 
     interface InterfaceName
+
+# Executable Java Applications
+
+    public static void main(String args[]){
+
+    }
+
+    _static_ public void main(String[] args)
+
+    public static void main(String... args)
+
+    public static void main(String[] arguments)
+
+    public static void main(String minnieMouse[])
+
+## Packages
+
+- Package statement should be the first line in code, except comments
+
+
 
 # Non-access modifiers
 
