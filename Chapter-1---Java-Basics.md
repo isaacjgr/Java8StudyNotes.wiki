@@ -38,6 +38,30 @@ Example: com.oracle.javacert.associate.ExamQuestion
 
 - Import could include all classes and interfaces inside 
 
+## Access Modifiers
+
+These can be applied to classes, interfaces, class variables and methods.
+
+- Public: accessible across all packages, derived and unrelated classes
+
+- Protected: accessible for all inside same package. Derived classes (inheritance), also in another packages
+
+- Default: accessible just within same package
+
+- Private: Non-accessible from any other side.
+
+* Java entities and access modifiers
+
+Entity name  ----------------------- public -- protected -- private
+
+Top-level class, interface, enum ----- ✓ ------ ✗ ------ ✗
+
+Class variables and methods ---------- ✓ ------ ✓------- ✓
+
+Instance variables and methods ------- ✓ ------ ✓ ------ ✓
+
+Method parameter and local variables - ✗ ------ ✗ ------ ✗
+
 # Non-access modifiers
 
 ## Abstract
