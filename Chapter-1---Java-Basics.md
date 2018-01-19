@@ -50,19 +50,29 @@ These can be applied to classes, interfaces, class variables and methods.
 
 - Private: Non-accessible from any other side.
 
-* Java entities and access modifiers
+   * Java entites and access modifiers
 
-Entity name  ----------------------- public -- protected -- private
+    Entity name  ----------------------- public -- protected -- private
 
-Top-level class, interface, enum ----- ✓ ------ ✗ ------ ✗
+    Top-level class, interface, enum ----- ✓ ------ ✗ ------ ✗
 
-Class variables and methods ---------- ✓ ------ ✓------- ✓
+    Class variables and methods ---------- ✓ ------ ✓------- ✓
 
-Instance variables and methods ------- ✓ ------ ✓ ------ ✓
+    Instance variables and methods ------- ✓ ------ ✓ ------ ✓
 
-Method parameter and local variables - ✗ ------ ✗ ------ ✗
+    Method parameter and local variables - ✗ ------ ✗ ------ ✗
 
 # Non-access modifiers
+
+    - Synchronized method: Can't be accessible by multiple threads. 
+
+    - Native method: Calls and makes use libraries implemented in other programming languages like C or C++
+
+    - Transient variable: Variable is not serialized when the object is serialized
+
+    - Volatile variable: variable can be modified by different threads
+
+    - Strictfp: (not for variables) Classes, interfaces and methods calculations using floating-point numbers are identical in all platforms.
 
 ## Abstract
 
@@ -71,8 +81,6 @@ Method parameter and local variables - ✗ ------ ✗ ------ ✗
 - A concrete class can't define abstract methods
 
 - Interfaces are abstract by default
-
-
 
 - Abstract methods doesn't have a body, they are implemented by derived classes
 
@@ -86,6 +94,10 @@ Final could be used in classes, variables or methods
 
 - A final class can't be extended by another class
 
-- A final variable can't be reasigned a value. But calling methods that change the state could be possible.
+- A final variable can be asigned a value just once. But calling methods that change the state could be possible.
 
 - A final mehod can't be override by extended class
+
+## Static
+
+Can be used for Variables, methods, classes and interfaces.
