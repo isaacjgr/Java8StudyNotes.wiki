@@ -104,3 +104,8 @@ Can be used for Variables, methods, classes and interfaces.
 
 - Variables: Static variable exist independently of any instance of a class, also can be accessed even when no instance of a class is created. This is shared by all objects of a class.
 
+- **Static and Final** can be used together to define **constants**.
+
+- Static methods could be used to manipulate static variables.
+
+- 
