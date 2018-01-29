@@ -112,11 +112,11 @@ Can be used for Variables, methods, classes and interfaces.
 
 - Top level class can not be declared Static, just nested classes. Example:
 
-    class Person {
+      class Person {
 
         static class Adress {}
 
         static interface MyInterface {}
 
-    }
+      }
 
