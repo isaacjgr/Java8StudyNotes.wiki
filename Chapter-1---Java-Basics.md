@@ -102,10 +102,21 @@ Final could be used in classes, variables or methods
 
 Can be used for Variables, methods, classes and interfaces.
 
-- Variables: Static variable exist independently of any instance of a class, also can be accessed even when no instance of a class is created. This is shared by all objects of a class.
+- Variables: **Static variable exist independently of any instance of a class (also if the instance is null)**, also can be accessed even when no instance of a class is created. **This is shared by all objects of a class**.
 
 - **Static and Final** can be used together to define **constants**.
 
-- Static methods could be used to manipulate static variables.
+- Static methods are not associated with objects 
 
-- 
+- Static methods can not use any of non-static instance variables, but non-static methods and variables can use static methods and variables.
+
+- Top level class can not be declared Static, just nested classes. Example:
+
+    class Person {
+
+        static class Adress {}
+
+        static interface MyInterface {}
+
+    }
+
