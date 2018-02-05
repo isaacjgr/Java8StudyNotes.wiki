@@ -1,25 +1,3 @@
-Cummins
-
-caja 6 curators
-
-39 950
-
-max life - caja 6 cuartos 21500
-
-sintetico - caja 36 000
-
-mineral - 35 700
-
-
-
-guacamaya
-
-atf+4 - 6960
-
-20w50 - 21 800
-
-		4 500
-
 Rutina de ejercicios
 
 Correr
