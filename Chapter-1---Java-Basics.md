@@ -120,3 +120,27 @@ Can be used for Variables, methods, classes and interfaces.
 
       }
 
+# Sample exam questions
+
+1.1. b, d (e. None of the above)
+
+1.2. a, b, d (Good)
+
+1.3. d (Good)
+
+1.4. b, c (Good)
+
+1.5. a (d. args[0] counts)
+
+1.6. c (Good)
+
+1.7. c (Good)
+
+1.8. b (Good)
+
+1.9. c. Wont compile (Good)
+
+1.10. a. Print Java (c. not public class can not be accessed, even if it's explicitly imported
+
+1.11. a (Good)
+
