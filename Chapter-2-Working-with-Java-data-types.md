@@ -1,20 +1,24 @@
 # Primitive variables
 
-- char
+## char
 
-- byte
+## byte
 
-- short
+## short
 
-- int
+## int
 
-- long
+## long
 
-- float
+## float
 
-- double
+## double
 
-- boolean
+## Boolean
+
+boolean can store one of two values: _true_ or _false_
+
+
 
 # Identifiers
 
